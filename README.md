@@ -34,7 +34,7 @@ termux getting killed in background
 Live demo: https://notforxelite.github.io/cps-test/
 
 # Images
-![CPS Test screenshot](screenshott.png)
+![CPS Test screenshot](screenshoott.png)
 
 # Thank you
 thanks for reviewing byee
